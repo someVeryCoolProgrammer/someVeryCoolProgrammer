@@ -6,4 +6,4 @@ I make free; open-source; general purpose software that values user privacy. Unf
 
 - [outshell](https://github.com/someVeryCoolProgrammer/outshell)
 - [outbot](https://github.com/someVeryCoolProgrammer/outbot)
-- This project is currently un-useable: [Hotel Channel Manager](https://github.com/someVeryCoolProgrammer/Hotel-Channel-Manager)
+- [myth](https://github.com/someVeryCoolProgrammer/myth)

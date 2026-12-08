@@ -6,5 +6,5 @@
 
 > projects --ls
 
->> `outshell <https://github.com/someVeryCoolProgrammer/outshell>`_
->> `myth <https://github.com/someVeryCoolProgrammer/myth>`_
+|>> `outshell <https://github.com/someVeryCoolProgrammer/outshell>`_
+|>> `myth <https://github.com/someVeryCoolProgrammer/myth>`_
